@@ -2,7 +2,7 @@
 
 **Channel Brief** ("the App") · Last updated: December 16, 2026
 
-Replace `wickfv`, `fidelwickstroo@gmail.com` and `[GOVERNING LAW / JURISDICTION]` before publishing, and have these terms reviewed by a qualified lawyer.
+Operator: wickfv. Contact: fidelwickstroo@gmail.com.
 
 ## 1. Acceptance
 

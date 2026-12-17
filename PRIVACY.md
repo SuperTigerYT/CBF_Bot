@@ -2,7 +2,7 @@
 
 **Channel Brief** ("the App") · Last updated: December 16, 2026
 
-This policy explains what data the App handles. Replace `fidelwickstroo@gmail.com` and `wickfv` before publishing, and have it reviewed by a qualified lawyer for your jurisdiction.
+This policy explains what data the App handles.
 
 ## 1. Who we are
 
