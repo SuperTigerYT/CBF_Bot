@@ -50,7 +50,7 @@ We may update these Terms and will change the date above. Continued use after ch
 
 ## 12. Governing law
 
-These Terms are governed by the laws of [GOVERNING LAW / JURISDICTION], without regard to conflict-of-law rules.
+These Terms are governed by the laws of the United States, without regard to conflict-of-law rules.
 
 ## 13. Contact
 
