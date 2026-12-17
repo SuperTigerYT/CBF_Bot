@@ -1,0 +1,23 @@
+{
+  "name": "channel-brief",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.12"
+  },
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "build": "tsc -p server && tsc -p client && npm run build -w client",
+    "start": "node --env-file-if-exists=.env dist/server/index.js",
+    "test": "node --test server/test/*.test.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "^24.10.0",
+    "prettier": "^3.6.2"
+  }
+}
