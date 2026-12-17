@@ -2,11 +2,11 @@
 
 **Channel Brief** ("the App") · Last updated: December 16, 2026
 
-This policy explains what data the App handles. Replace `[CONTACT EMAIL]` and `[OPERATOR NAME]` before publishing, and have it reviewed by a qualified lawyer for your jurisdiction.
+This policy explains what data the App handles. Replace `fidelwickstroo@gmail.com` and `wickfv` before publishing, and have it reviewed by a qualified lawyer for your jurisdiction.
 
 ## 1. Who we are
 
-The App is operated by [OPERATOR NAME] ("we", "us"). Contact: [CONTACT EMAIL].
+The App is operated by wickfv ("we", "us"). Contact: fidelwickstroo@gmail.com.
 
 ## 2. What the App does
 
@@ -40,7 +40,7 @@ Only to authenticate you, verify permissions, generate the summary you requested
 
 ## 7. Your choices and rights
 
-Depending on where you live, you may have rights to access, correct, or delete your data, or to object to processing. Because we do not store message content or user profiles, most data is gone automatically. To request deletion of server settings or ask any privacy question, contact [CONTACT EMAIL]. You can also remove the App from your server at any time and revoke its authorization in Discord's settings.
+Depending on where you live, you may have rights to access, correct, or delete your data, or to object to processing. Because we do not store message content or user profiles, most data is gone automatically. To request deletion of server settings or ask any privacy question, contact fidelwickstroo@gmail.com. You can also remove the App from your server at any time and revoke its authorization in Discord's settings.
 
 Server administrators are responsible for informing their members that the App may process channel messages and for having a lawful basis to do so.
 
@@ -58,4 +58,4 @@ We may update this policy and will change the date above. Continued use means yo
 
 ## 11. Contact
 
-[CONTACT EMAIL]
+fidelwickstroo@gmail.com

@@ -2,7 +2,7 @@
 
 **Channel Brief** ("the App") · Last updated: December 16, 2026
 
-Replace `[OPERATOR NAME]`, `[CONTACT EMAIL]` and `[GOVERNING LAW / JURISDICTION]` before publishing, and have these terms reviewed by a qualified lawyer.
+Replace `wickfv`, `fidelwickstroo@gmail.com` and `[GOVERNING LAW / JURISDICTION]` before publishing, and have these terms reviewed by a qualified lawyer.
 
 ## 1. Acceptance
 
@@ -30,7 +30,7 @@ The service is provided on a best-effort basis. We may apply usage limits, chang
 
 ## 7. Intellectual property
 
-The App's software is owned by [OPERATOR NAME] or its licensors. You keep rights in your own content. You grant us a limited right to process that content solely to provide the service.
+The App's software is owned by wickfv or its licensors. You keep rights in your own content. You grant us a limited right to process that content solely to provide the service.
 
 ## 8. Disclaimer
 
@@ -38,7 +38,7 @@ THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, E
 
 ## 9. Limitation of liability
 
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, [OPERATOR NAME] WILL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR LOSS OF DATA OR PROFITS, ARISING FROM USE OF THE APP. TOTAL LIABILITY WILL NOT EXCEED USD $100.
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, wickfv WILL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR LOSS OF DATA OR PROFITS, ARISING FROM USE OF THE APP. TOTAL LIABILITY WILL NOT EXCEED USD $100.
 
 ## 10. Termination
 
@@ -54,4 +54,4 @@ These Terms are governed by the laws of [GOVERNING LAW / JURISDICTION], without 
 
 ## 13. Contact
 
-[CONTACT EMAIL]
+fidelwickstroo@gmail.com
